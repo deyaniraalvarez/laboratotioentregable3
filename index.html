@@ -1,1 +1,44 @@
 variables
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Calculadora - Laboratorio JS</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Calculadora - Laboratorio 3 (JS)</h1>
+
+    <div class="calc">
+      <label>Número 1
+        <input id="num1" type="number" value="0" />
+      </label>
+
+      <label>Número 2
+        <input id="num2" type="number" value="0" />
+      </label>
+
+      <label>Operación
+        <select id="operacion">
+          <option value="suma">suma</option>
+          <option value="resta">resta</option>
+          <option value="multiplicacion">multiplicación</option>
+          <option value="division">división</option>
+        </select>
+      </label>
+
+      <button id="calcularBtn">Calcular</button>
+
+      <section id="resultado" class="resultado">Resultado: <span id="resValor">—</span></section>
+    </div>
+
+    <section class="nota">
+      <p>La función principal se encuentra en <code>js/script.js</code>.</p>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
