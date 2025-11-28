@@ -55,9 +55,3 @@ document.addEventListener("DOMContentLoaded", () => {
     resSpan.textContent = resultado;
   });
 });
-
-// --- Ejemplos de uso en consola (puedes borrarlos si quieres):
-// console.log(realizarOperacion(3, 2, "suma")); // 5
-// console.log(realizarOperacion(10, 4, "resta")); // 6
-// console.log(realizarOperacion(6, 3, "multiplicacion")); // 18
-// console.log(realizarOperacion(8, 2, "division")); // 4
